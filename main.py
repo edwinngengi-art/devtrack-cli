@@ -14,7 +14,7 @@ parser = argparse.ArgumentParser(
 subparsers = parser.add_subparsers(dest="command")
 
 
-# USER COMMANDS
+# user commands
 
 add_user = subparsers.add_parser("add-user")
 add_user.add_argument("--name", required=True)
@@ -25,7 +25,7 @@ delete_user = subparsers.add_parser("delete-user")
 delete_user.add_argument("--id", type=int, required=True)
 
 
-# PROJECT COMMANDS
+# project commands
 
 add_project = subparsers.add_parser("add-project")
 add_project.add_argument("--title", required=True)
@@ -40,7 +40,7 @@ delete_project = subparsers.add_parser("delete-project")
 delete_project.add_argument("--id", type=int, required=True)
 
 
-# TASK COMMANDS
+# Task commands
 
 add_task = subparsers.add_parser("add-task")
 add_task.add_argument("--title", required=True)
@@ -58,7 +58,7 @@ delete_task.add_argument("--id", type=int, required=True)
 args = parser.parse_args()
 
 
-# USERS
+# Users
 
 if args.command == "add-user":
     user = ProjectService.add_user(args.name)
@@ -85,7 +85,7 @@ elif args.command == "delete-user":
     console.print("User deleted")
 
 
-# PROJECTS
+# Projects
 
 elif args.command == "add-project":
     project = ProjectService.add_project(
@@ -138,7 +138,7 @@ elif args.command == "delete-project":
     console.print("Project deleted")
 
 
-# TASKS
+# Tasks
 
 elif args.command == "add-task":
     task = ProjectService.add_task(
