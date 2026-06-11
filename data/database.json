@@ -1,0 +1,20 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alex"
+        },
+        {
+            "id": 2,
+            "name": "Alex"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "School Portal",
+            "owner_id": 1
+        }
+    ],
+    "tasks": []
+}
